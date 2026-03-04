@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script> 
+            let a =34;
+            console.log(a);
+
+            let obj1 = {                                               //obj = dict, usinf fun in obj
+                a:22,                                                  // at console obj1.fun(2,3) = 5 
+                b: 33,
+                fun : function hello1(num1,num2){ 
+                    console.log("the sum of num1+num2" , num1+num2);
+                }
+                
+            }
+
+            document.addEventListener("click", function click() {      //.addEventListener() used with function
+                //console.log("You clicked!")
+                //alert("you clicked ")
+                let conf = confirm('Are you sure?')                   // popup "are you sure" with 2 buttons "ok"  "cancel"
+                console.log(conf)                                     // if clicked "ok" console.log mei "true" ayanga 
+            })                                                        // if clicked "cancel" console.log mei "false" aayanga
+
+            setTimeout(() => {
+                console.log("this comes in settimeout function . ")
+                
+            }, 1000);
+            console.log("this is antthing.")
+        
+    </script>
+</head>
+<body>
+    i am learning js 
+</body>
+</html>
